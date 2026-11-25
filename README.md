@@ -2,7 +2,9 @@
 
 Sparse idle HUD. **Stay Dark Stay On** on one tab. **MFS Lab** on the other.
 
-Private repo. Specs are typical SKUs, not a wattmeter.
+Live app: https://nearblack.grok.me/
+
+Specs are typical SKUs, not a wattmeter.
 
 ## Install on any machine (Windows, Mac, Linux)
 
@@ -17,7 +19,7 @@ Private repo. Specs are typical SKUs, not a wattmeter.
 Needs [Node.js 22](https://nodejs.org/).
 
 ```bash
-git clone git@github.com:AdventureNLearn/nearblack.git
+git clone https://github.com/AdventureNLearn/nearblack.git
 cd nearblack
 npm install
 npm run dev
