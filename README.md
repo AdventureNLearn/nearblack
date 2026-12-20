@@ -44,4 +44,6 @@ The lab event log was stripped from production. Snapshot lives in [`archive/even
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+[MITNC-1.0](LICENSE-MITNC) (LicenseRef-MITNC-1.0) for eligible original software. Historical MIT terms: [LICENSE](LICENSE).
+
+MITNC-1.0 applies solely to eligible original application software and technical tooling to the extent AdventureNLearn holds relicensing rights. Creative IP, artwork, branding, media, archived event logs, contributor-owned material, imported software and data, upstream licenses, dependencies and third-party notices retain their existing rights and permissions and are excluded from relicensing. Previously granted MIT rights remain unaffected. Confidential material is excluded. Existing privacy, governance and simulation accuracy safeguards remain unchanged. This licensing change does not authorize disclosure or deployment.
